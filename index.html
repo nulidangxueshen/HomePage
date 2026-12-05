@@ -7,24 +7,17 @@
     <script>
         function updateTime() {
             const timeElement = document.getElementById('real-time');
-            const now = new Date();
-
-            
-            const year = now.getFullYear();
-            const month = String(now.getMonth() + 1).padStart(2, '0');
-            const day = String(now.getDate()).padStart(2, '0');
-            const hours = String(now.getHours()).padStart(2, '0');
+            const now     = new Date();
+            const year    = now.getFullYear();
+            const month   = String(now.getMonth() + 1).padStart(2, '0');
+            const day     = String(now.getDate()).padStart(2, '0');
+            const hours   = String(now.getHours()).padStart(2, '0');
             const minutes = String(now.getMinutes()).padStart(2, '0');
             const seconds = String(now.getSeconds()).padStart(2, '0');
-
             const timeString = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
-            
-            
             timeElement.textContent = timeString;
         }
-
         setInterval(updateTime, 1000);
-
         updateTime();
     </script>
     <style>
@@ -366,7 +359,7 @@
             </div>
         </div>
 
-        <h3 class="block-h3-v2">合著作者（仅展示代表性合作成果’）</h3>
+        <h3 class="block-h3-v2">合著作者（仅展示代表性合作成果）</h3>
         <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid #f1f5f9; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
             <div class="paper-item">
                 <span class="paper-title">BrainFuse: a unified infrastructure integrating realistic biological modeling and core AI methodology</span>
