@@ -8,27 +8,19 @@
         function updateTime() {
             const timeElement = document.getElementById('real-time');
             const now = new Date();
-
-            
             const year = now.getFullYear();
             const month = String(now.getMonth() + 1).padStart(2, '0');
             const day = String(now.getDate()).padStart(2, '0');
             const hours = String(now.getHours()).padStart(2, '0');
             const minutes = String(now.getMinutes()).padStart(2, '0');
             const seconds = String(now.getSeconds()).padStart(2, '0');
-
             const timeString = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
-            
-            
             timeElement.textContent = timeString;
         }
-
         setInterval(updateTime, 1000);
-
         updateTime();
     </script>
     <style>
-        
         :root {
             --primary: #2563eb;
             --primary-soft: #eff6ff;
@@ -362,6 +354,17 @@
                 <div class="paper-venue">
                     <span class="tag tag-ccf-c">CCF-C</span>
                     <span>ICIC 2025</span>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="block-h3-v2">合著作者（仅展示 ‘CNS正刊及其子刊’ 或 ‘与本人研究方向密切相关的高质量合作成果’）</h3>
+        <div style="background: white; border-radius: 12px; overflow: hidden; border: 1px solid #f1f5f9; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+            <div class="paper-item">
+                <span class="paper-title">BrainFuse: a unified infrastructure integrating realistic biological modeling and core AI methodology</span>
+                <p class="text-gray">Baiyu Chen, Yujie Wu, Siyuan Xu, Peng Qu, Dehua Wu, Xu Chu, <strong>Haodong Bian</strong>, Shuo Zhang, Feng Wu, Bo Xu, Youhui Zhang, Zhengyu Ma, and Guoqi Li.</p>
+                <div class="paper-venue">
+                    <span>Nature Communications 2026 (Nature子刊)</span>
                 </div>
             </div>
         </div>
